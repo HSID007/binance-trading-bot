@@ -1,0 +1,11 @@
+2026-06-02 12:28:49,674 - root - INFO - Logging initialized. Logs are saved to C:\Users\huwai\Desktop\extension\trading_bot\trading_bot.log
+2026-06-02 12:28:56,587 - root - INFO - Logging initialized. Logs are saved to C:\Users\huwai\Desktop\extension\trading_bot\trading_bot.log
+2026-06-02 12:28:56,590 - Orders - INFO - Preparing MARKET BUY order for BTCUSDT. Qty: 0.05, Price: None, StopPrice: None
+2026-06-02 12:28:58,743 - BinanceClient - INFO - API Request: POST /fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.05, 'timestamp': 1780383539367, 'recvWindow': 5000, 'signature': '2413f908...'}
+2026-06-02 12:28:58,745 - BinanceClient - INFO - MOCK MODE ENABLED: Simulating API response locally.
+2026-06-02 12:28:58,745 - BinanceClient - INFO - API Response Status: 200 (MOCK)
+2026-06-02 12:29:03,053 - root - INFO - Logging initialized. Logs are saved to C:\Users\huwai\Desktop\extension\trading_bot\trading_bot.log
+2026-06-02 12:29:03,056 - Orders - INFO - Preparing LIMIT SELL order for BTCUSDT. Qty: 0.02, Price: 36500.0, StopPrice: None
+2026-06-02 12:29:03,965 - BinanceClient - INFO - API Request: POST /fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.02, 'price': 36500.0, 'timeInForce': 'GTC', 'timestamp': 1780383544092, 'recvWindow': 5000, 'signature': '9d6986f1...'}
+2026-06-02 12:29:03,965 - BinanceClient - INFO - MOCK MODE ENABLED: Simulating API response locally.
+2026-06-02 12:29:03,966 - BinanceClient - INFO - API Response Status: 200 (MOCK)
